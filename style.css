@@ -3,7 +3,7 @@ body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:#
 img{max-width:100%}
 a{color:#0b5cb5}
 header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 5%;background:#fff}
-.logo{height:42px;display:block}
+.logo{height:64px;display:block}
 header nav{display:flex;flex-wrap:wrap;gap:36px}
 header nav a{text-decoration:none;font-weight:700;padding:4px 6px;border-bottom:4px solid transparent}
 header nav a.on{border-bottom-color:#ffc72c}
