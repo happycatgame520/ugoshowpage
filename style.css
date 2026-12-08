@@ -26,7 +26,7 @@ input,select,textarea{display:block;width:100%;padding:9px 12px;border:1px solid
 .agree input{display:inline;width:auto}
 form .btn{display:block;margin:auto;padding:12px 60px}
 footer{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;background:#0b5cb5;color:#fff;padding:36px 6%;border-top:12px solid #ffd968}
-footer img{height:42px;background:#fff;border-radius:8px;padding:4px 8px}
+footer img{height:64px;width:auto}
 footer nav a{color:#fff;text-decoration:none;margin:0 14px}
 h1.big{font-size:3rem}.orange{color:#ff8a00}.line{background:#fff;color:#0b5cb5;border:2px solid #0b5cb5}
 .num{display:inline-grid;place-items:center;width:40px;height:40px;margin-right:10px;border-radius:50%;background:#0b5cb5;color:#fff}
